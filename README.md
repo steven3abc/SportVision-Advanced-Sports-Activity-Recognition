@@ -169,3 +169,6 @@ For using your own data, ensure it follows the same format structure as specifie
    - Multi-scale feature capture (1x1, 3x3, 5x5 convolutions)
    - Dimensional reduction using 1x1 convolutions
    - Progressive channel expansion for rich feature representation
+
+## License
+MIT License – see [LICENSE](./LICENSE) for details.
